@@ -1,0 +1,12 @@
+{
+  "language": "postgresql",
+  "tabWidth": 2,
+  "keywordCase": "upper",
+  "linesBetweenQueries": 2,
+  "dataTypeCase": "upper",
+  "denseOperators": false,
+  "expressionWidth": 150,
+  "functionCase": "upper",
+  "identifierCase": "lower",
+  "logicalOperatorNewline": "after"
+}
