@@ -1,4 +1,4 @@
-# geni-core
+# Golang boiler
 
 A minimal, production-ready Go API boilerplate with clean architecture, JWT authentication, and PostgreSQL.
 
